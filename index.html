@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quản Lý Việc Làm Thêm - Trang Chủ</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom mb-5">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><i class="bi bi-briefcase-fill me-2"></i>JobManager</a
+        >
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link active" href="index.html">Trang Chủ</a>
+          <a class="nav-link" href="management.html">Quản Lý</a>
+          <a class="nav-link" href="debug.html">Trang Debug</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="text-center mb-5">
+        <h1 class="fw-bold text-primary mb-3">Giới Thiệu Việc Làm Thêm</h1>
+        <p class="text-muted">
+          Quản lý và theo dõi thu nhập cá nhân một cách dễ dàng.
+        </p>
+      </div>
+
+      <div class="row align-items-center mb-5">
+        <div class="col-md-5 text-center mb-4 mb-md-0">
+          <h4 class="fw-semibold mb-3">
+            <i class="bi bi-person-badge me-2"></i>Ảnh check-in cá nhân
+          </h4>
+          <img src="facephoto.png" class="img-checkin" alt="Ảnh cá nhân" />
+        </div>
+
+        <div class="col-md-7">
+          <h4 class="fw-semibold mb-3 text-center">
+            <i class="bi bi-buildings me-2"></i>Nơi làm việc thực tế
+          </h4>
+          <div
+            id="workplaceCarousel"
+            class="carousel slide shadow-sm rounded overflow-hidden"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="workplace.jpg"
+                  class="d-block w-100"
+                  alt="1st Workplace Photo"
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="workplace1.jpg"
+                  class="d-block w-100"
+                  alt="2nd Workplace Photo"
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#workplaceCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#workplaceCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="fw-bold mb-4">
+        <i class="bi bi-list-task me-2"></i>Danh sách công việc
+      </h4>
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div
+            class="card card-custom shadow-sm h-100 border-top border-primary border-4"
+          >
+            <div class="card-body text-center p-4">
+              <i class="bi bi-cup-hot text-primary fs-1 mb-3"></i>
+              <h5 class="card-title fw-bold">Phục vụ quán Cafe</h5>
+              <p class="card-text text-muted">
+                Pha chế và phục vụ khách hàng. Thời gian linh hoạt, rèn luyện kỹ
+                năng giao tiếp.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div
+            class="card card-custom shadow-sm h-100 border-top border-success border-4"
+          >
+            <div class="card-body text-center p-4">
+              <i class="bi bi-book text-success fs-1 mb-3"></i>
+              <h5 class="card-title fw-bold">Gia sư Toán</h5>
+              <p class="card-text text-muted">
+                Dạy kèm Toán cho học sinh cấp 2. Củng cố kiến thức và kiếm thêm
+                thu nhập ổn định.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div
+            class="card card-custom shadow-sm h-100 border-top border-warning border-4"
+          >
+            <div class="card-body text-center p-4">
+              <i class="bi bi-pencil-square text-warning fs-1 mb-3"></i>
+              <h5 class="card-title fw-bold">Cộng tác viên Content</h5>
+              <p class="card-text text-muted">
+                Viết bài chuẩn SEO cho các fanpage. Công việc online, linh động
+                thời gian hoàn toàn.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

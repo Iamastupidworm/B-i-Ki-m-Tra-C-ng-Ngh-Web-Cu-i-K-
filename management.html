@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quản Lý Thu Nhập</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom mb-5">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><i class="bi bi-briefcase-fill me-2"></i>JobManager</a
+        >
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="index.html">Trang Chủ</a>
+          <a class="nav-link active" href="management.html">Quản Lý</a>
+          <a class="nav-link" href="debug.html">Trang Debug</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mb-5">
+      <div class="card card-custom shadow-sm mb-5">
+        <div class="card-body p-4 p-md-5">
+          <h3 class="fw-bold mb-4">
+            <i class="bi bi-plus-circle me-2 text-primary"></i>Nhập Ca Làm Việc
+          </h3>
+          <form id="jobForm" class="row g-4">
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Mã số SV (MSV)</label>
+              <input
+                type="number"
+                id="msv"
+                class="form-control bg-light border-0"
+                required
+              />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Tên công việc</label>
+              <input
+                type="text"
+                id="jobName"
+                class="form-control bg-light border-0"
+                required
+              />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Số giờ làm</label>
+              <input
+                type="number"
+                id="hours"
+                class="form-control bg-light border-0"
+                min="1"
+                required
+              />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Đơn giá/giờ (VNĐ)</label>
+              <input
+                type="number"
+                id="rate"
+                class="form-control bg-light border-0"
+                min="0"
+                required
+              />
+            </div>
+            <div class="col-12 text-end mt-4">
+              <button
+                type="submit"
+                class="btn btn-primary px-4 py-2 fw-semibold"
+              >
+                <i class="bi bi-save me-2"></i>Thêm ca làm
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <h3 class="fw-bold mb-4">
+        <i class="bi bi-bar-chart-fill me-2 text-success"></i>Bảng Thống Kê Thu
+        Nhập
+      </h3>
+      <div class="table-responsive">
+        <table
+          class="table table-custom table-hover bg-white text-center align-middle"
+        >
+          <thead class="table-dark">
+            <tr>
+              <th class="py-3">MSV</th>
+              <th class="py-3">Tên công việc</th>
+              <th class="py-3">Số giờ làm</th>
+              <th class="py-3">Đơn giá/giờ</th>
+              <th class="py-3">Thành tiền</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+          <tfoot class="table-warning fw-bold fs-5">
+            <tr>
+              <td colspan="4" class="text-end py-3">TỔNG THU NHẬP:</td>
+              <td class="text-danger py-3">
+                <span id="totalIncome">0</span> VNĐ
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+    <script src="management.js"></script>
+  </body>
+</html>
